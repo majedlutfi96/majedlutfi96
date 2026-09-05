@@ -41,6 +41,15 @@ Other
 
 ## Selected Experience
 
+### go-e — Senior Backend & Cloud Engineer
+01/2026 – Present · Berlin, Germany
+- Built REST APIs (Node.js, PostgreSQL) to manage and configure EV charging stations remotely.
+- Developed a Go WebSocket service for real-time communication between cloud and charging hardware.
+- Created a Kestra pipeline that ingests global energy tariffs so chargers adapt to local pricing.
+- Automated application deployments with Ansible and GitLab CI/CD, and ran the WireGuard mesh connecting the servers.
+- Managed self-hosted infrastructure and ClickHouse databases with sharding, redundancy, and S3 backups.
+- Led NIS2 compliance work covering access control, service documentation, and security monitoring.
+
 ### Proxify — Software Engineer (part-time contract)
 12/2024 – 05/2025
 - Built a full-stack admin dashboard (Next.js, React, TypeScript, Tailwind, shadcn/ui).
