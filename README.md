@@ -25,7 +25,7 @@ Primary languages and frameworks
 - React · Next.js · NestJS
 
 Infrastructure & DevOps
-- AWS (EC2, ECS, EKS, Lambda, RDS, S3, ElastiCache, IAM, WAF) · Azure · GCP
+- AWS (EC2, ECS, EKS, ECR, Lambda, RDS, S3, ElastiCache, IAM, WAF) · Azure · GCP
 - Docker · Kubernetes · Terraform · Ansible · GitHub Actions
 
 Data, Streaming & Messaging
@@ -62,7 +62,7 @@ Other
 - Architected scalable proxy & VPN platforms converting SIMs into portable proxies (mobile & server).
 - Built WireGuard/OpenVPN-based VPN infra and proxy stacks (HAProxy, 3proxy, nginx).
 - Designed Cloud Router to interconnect VPS providers for SOCKS/HTTP forwarding bypassing NAT.
-- Deployed cloud-native solutions on AWS (EKS/ECS/Lambda/RDS/etc.) and automated with Terraform & Ansible.
+- Deployed cloud-native solutions on AWS (EKS/ECS/ECR/Lambda/RDS/etc.) and automated with Terraform & Ansible.
 - Developed microservices (Python, Go, Node.js), CI/CD pipelines, tests, and code-review culture.
 
 ### Acacus Technologies — Senior IoT System Engineer
@@ -70,7 +70,7 @@ Other
 - Led IoT team building a fleet management platform for tens of thousands of vehicles.
 - Designed telemetry pipeline integrating CAN BUS/OBD2, multi-camera streaming (H.264/H.265), and edge AI models.
 - Implemented MQTT bidirectional control, Kafka for ingestion, and job queues with RabbitMQ + Celery.
-- Developed resilient Linux-based edge services and deployed cloud + Kubernetes solutions on Azure.
+- Developed resilient Linux-based edge services and deployed cloud + Kubernetes solutions on Azure (AKS).
 
 ### Microsoft — Security Support Engineer
 12/2020 – 07/2021
